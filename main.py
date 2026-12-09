@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """How to Make Madam Moiselle Perfume.
 
-Writes one short DIY recipe for an "inspired by" recreation of Madam
+Writes a single short DIY recipe for an "inspired by" recreation of Madam
 Moiselle perfume — built from its public scent notes (top orange,
 mandarin, bergamot, orange blossom; heart Turkish rose, jasmine, ylang
 ylang, mimosa; base patchouli, white musk, vanilla, vetiver, tonka,
@@ -21,7 +21,7 @@ ENTRY = (
 
 
 def main() -> None:
-    # Gate self-check (bounty rule: 1-280 UTF-8 chars, not only whitespace).
+    # Self-check gate (bounty rule: 1-280 UTF-8 chars, not only whitespace).
     assert 1 <= len(ENTRY) <= 280, f"entry is {len(ENTRY)} chars, gate is 1-280"
     assert ENTRY.strip(), "entry must not be only whitespace"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
