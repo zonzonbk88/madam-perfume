@@ -148,3 +148,45 @@ Stress test: **3–0. Final stands, no return to polish needed.**
 
 ## Final entry (276 chars, gate 1–280 ✓)
 > 30ml perfumer's alcohol. Drops: top orange 3, mandarin 2, bergamot 2, orange blossom 1; heart Turkish rose 3, jasmine 3, ylang ylang 2, mimosa 1; base patchouli 2, white musk 2, vanilla 2, vetiver 1, tonka 1, opoponax 1. Macerate 14d, shake daily. Patch-test; never undiluted.
+
+---
+
+## Independent verification — second session (2026-12-09 ~08:20 +07)
+
+Rebuilt from scratch in this session: I re-read the kit (competition.yaml + RULES.txt)
+and the playbook, then wrote my own 3 decent baselines and duelled the chosen
+final (V1b, 276 chars) against each, applying the kit's judge criteria strictly
+in order: (1) is it a short DIY Madam Moiselle recipe; (2) fidelity to the
+14-note profile; (3) followability — usable ingredients, proportions, maceration;
+(4) safety; (5) vividness / how well it reads.
+
+### Baseline V-B1 — complete list, no proportions (254 chars)
+> To make Madam Moiselle, mix orange, mandarin, bergamot, orange blossom, Turkish rose, jasmine, ylang ylang, mimosa, patchouli, white musk, vanilla, vetiver, tonka and opoponax in perfumer's alcohol. Rest 14 days, shake daily. Patch-test; never undiluted.
+**Final wins.** #2 fidelity ties — both name all 14 notes (B1 even keeps the
+top/heart/base grouping only by word order). #3 decides: the final gives an exact
+drop count for every note plus a 30ml carrier volume; B1 gives no proportion for
+any note, so a maker cannot reproduce the scent — "mix … in perfumer's alcohol"
+is a shopping list, not a recipe.
+
+### Baseline V-B2 — vivid but vague (222 chars)
+> Madam Moiselle sparkles: bright orange and bergamot over Turkish rose and jasmine, settling into patchouli, vanilla and white musk. Blend the oils in perfumer's alcohol, let it rest two weeks, then spray. Patch-test first.
+**Final wins, margin wide.** #2 decides first: B2 names only 7 of 14 notes —
+missing mandarin, orange blossom, ylang ylang, mimosa, white musk, vetiver,
+tonka, opoponax — so it is not faithful to the profile. #3 also decides: no
+proportions, no carrier volume, no daily-shake routine.
+
+### Baseline V-B3 — steps but half the notes (204 chars)
+> Mix 30ml perfumer's alcohol with a few drops each of orange, rose, jasmine, patchouli and vanilla. Shake, rest 14 days, then decant into a spray bottle. Patch-test on skin first and never apply undiluted.
+**Final wins.** #2 decides: B3 names 5 of 14 notes, drops "Turkish" from rose,
+and "a few drops each" is not a proportion. #3 also favours the final (exact
+per-note drop counts vs "a few drops"). B3's only edge is #4 wording
+("never apply undiluted" is marginally clearer than "never undiluted"), but
+criterion #4 is reached only after #2 and #3, both of which the final wins.
+
+### Verification result: 3–0. Final stands.
+No weakness found that a polish round could fix within 280 chars: every note
+already carries an exact count, the carrier volume, maceration time + shake
+routine, and both safety notes (patch-test + never undiluted) are present.
+Any added vividness would have to displace a proportion or a safety note,
+which would lose at #2/#3/#4 before #5 is ever reached. The chosen recipe is
+adopted unchanged as the entry.

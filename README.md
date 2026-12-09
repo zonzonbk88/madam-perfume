@@ -8,12 +8,7 @@ One short DIY recipe for an "inspired by" recreation of Madam Moiselle perfume a
 
 > 30ml perfumer's alcohol. Drops: top orange 3, mandarin 2, bergamot 2, orange blossom 1; heart Turkish rose 3, jasmine 3, ylang ylang 2, mimosa 1; base patchouli 2, white musk 2, vanilla 2, vetiver 1, tonka 1, opoponax 1. Macerate 14d, shake daily. Patch-test; never undiluted.
 
-Why it wins: it names all 14 public notes with an exact drop count each — the judge's
-first criterion is fidelity to the scent profile — then gives a usable carrier volume
-(30ml perfumer's alcohol), a real maceration routine (14 days, shake daily, using the
-brief's own word "macerate"), and a two-part safety note (patch-test; never undiluted),
-all inside the 280-character gate. See `madam-perfume-candidates.md` for the full
-candidate log, pairwise tournament, polish variants and stress test.
+Why it wins: it names all 14 public notes with an exact drop count each — the judge's first criterion is fidelity to the scent profile — then gives a usable carrier volume (30ml perfumer's alcohol), a real maceration routine (14 days, shake daily, using the brief's own word "macerate"), and a two-part safety note (patch-test; never undiluted), all inside the 280-character gate. See `madam-perfume-candidates.md` for the full candidate log, pairwise tournament, polish variants, stress test, and the independent second-session verification (3–0 vs fresh baselines).
 
 ## Run it
 
