@@ -20,10 +20,16 @@ ENTRY = (
 )
 
 
+def _check(entry: str) -> str:
+    # Gate self-check (bounty rule: 1-280 UTF-8 chars, not only whitespace).
+    assert 1 <= len(entry) <= 280, f"entry is {len(entry)} chars, gate is 1-280"
+    assert entry.strip(), "entry must not be only whitespace"
+    assert "\n" not in entry, "entry must be exactly one line"
+    return entry
+
+
 def main() -> None:
-    # Self-check gate (bounty rule: 1-280 UTF-8 chars, not only whitespace).
-    assert 1 <= len(ENTRY) <= 280, f"entry is {len(ENTRY)} chars, gate is 1-280"
-    assert ENTRY.strip(), "entry must not be only whitespace"
+    _check(ENTRY)
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
